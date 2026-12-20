@@ -1,8 +1,8 @@
 # 📊 Weather Pipeline — Daily Summary
 
-_Generated: 2026-12-19 13:58 UTC_
+_Generated: 2026-12-20 14:13 UTC_
 
-**Total observations in database:** 35,520
+**Total observations in database:** 35,640
 **Cities tracked:** Lagos, London, New York, Sydney, Tokyo
 
 ---
@@ -10,7 +10,7 @@ _Generated: 2026-12-19 13:58 UTC_
 ## 🌡️ Last 7 Days Highlights
 
 - **Hottest:** Sydney — 92.3°F at 2026-12-15T06:00 UTC
-- **Coldest:** New York — 31.64°F at 2026-12-18T11:00 UTC
+- **Coldest:** New York — 29.3°F at 2026-12-20T09:00 UTC
 
 ---
 
@@ -18,11 +18,11 @@ _Generated: 2026-12-19 13:58 UTC_
 
 | City | Avg Temp (°F) | Avg Humidity (%) | Total Precip (mm) | Observations |
 |------|:---:|:---:|:---:|:---:|
-| Lagos | 83.8 | 81.1 | 2.2 | 178 |
-| London | 49.8 | 84.2 | 23.2 | 178 |
-| New York | 45.2 | 75.0 | 35.9 | 178 |
-| Sydney | 74.0 | 75.4 | 8.7 | 178 |
-| Tokyo | 45.1 | 74.9 | 34.9 | 178 |
+| Lagos | 83.6 | 80.2 | 2.0 | 177 |
+| London | 49.5 | 84.3 | 22.7 | 177 |
+| New York | 44.3 | 74.2 | 35.9 | 177 |
+| Sydney | 72.4 | 75.6 | 8.9 | 177 |
+| Tokyo | 43.7 | 76.9 | 54.5 | 177 |
 
 ---
 
@@ -30,6 +30,7 @@ _Generated: 2026-12-19 13:58 UTC_
 
 | Run At (UTC) | Status | Rows Loaded | Duration (s) |
 |---|:---:|:---:|:---:|
+| 2026-12-19T13:58:20 | ✅ success | 120 | 0.2 |
 | 2026-12-18T14:50:02 | ✅ success | 120 | 0.7 |
 | 2026-12-17T14:58:21 | ✅ success | 120 | 1.0 |
 | 2026-12-16T18:47:04 | ✅ success | 0 | 0.8 |
@@ -39,4 +40,3 @@ _Generated: 2026-12-19 13:58 UTC_
 | 2026-12-12T23:54:12 | ✅ success | 0 | 0.7 |
 | 2026-12-12T01:19:41 | ✅ success | 120 | 0.8 |
 | 2026-12-11T01:20:52 | ✅ success | 240 | 0.9 |
-| 2026-12-09T23:16:19 | ✅ success | 120 | 0.6 |
