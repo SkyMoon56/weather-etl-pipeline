@@ -1,8 +1,8 @@
 # 📊 Weather Pipeline — Daily Summary
 
-_Generated: 2026-12-20 14:13 UTC_
+_Generated: 2026-12-21 17:45 UTC_
 
-**Total observations in database:** 35,640
+**Total observations in database:** 35,760
 **Cities tracked:** Lagos, London, New York, Sydney, Tokyo
 
 ---
@@ -18,11 +18,11 @@ _Generated: 2026-12-20 14:13 UTC_
 
 | City | Avg Temp (°F) | Avg Humidity (%) | Total Precip (mm) | Observations |
 |------|:---:|:---:|:---:|:---:|
-| Lagos | 83.6 | 80.2 | 2.0 | 177 |
-| London | 49.5 | 84.3 | 22.7 | 177 |
-| New York | 44.3 | 74.2 | 35.9 | 177 |
-| Sydney | 72.4 | 75.6 | 8.9 | 177 |
-| Tokyo | 43.7 | 76.9 | 54.5 | 177 |
+| Lagos | 83.4 | 79.9 | 1.5 | 174 |
+| London | 49.0 | 85.1 | 28.7 | 174 |
+| New York | 43.0 | 71.7 | 35.9 | 174 |
+| Sydney | 71.5 | 75.8 | 8.5 | 174 |
+| Tokyo | 42.3 | 76.6 | 41.1 | 174 |
 
 ---
 
@@ -30,6 +30,7 @@ _Generated: 2026-12-20 14:13 UTC_
 
 | Run At (UTC) | Status | Rows Loaded | Duration (s) |
 |---|:---:|:---:|:---:|
+| 2026-12-20T14:13:44 | ✅ success | 120 | 0.7 |
 | 2026-12-19T13:58:20 | ✅ success | 120 | 0.2 |
 | 2026-12-18T14:50:02 | ✅ success | 120 | 0.7 |
 | 2026-12-17T14:58:21 | ✅ success | 120 | 1.0 |
@@ -39,4 +40,3 @@ _Generated: 2026-12-20 14:13 UTC_
 | 2026-12-13T23:38:05 | ✅ success | 120 | 0.8 |
 | 2026-12-12T23:54:12 | ✅ success | 0 | 0.7 |
 | 2026-12-12T01:19:41 | ✅ success | 120 | 0.8 |
-| 2026-12-11T01:20:52 | ✅ success | 240 | 0.9 |
